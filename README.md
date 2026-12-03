@@ -7,3 +7,4 @@
 - Original UI files: `web/build_backup/`
 
 Licensed under GPL-3.0, see [LICENSE](./LICENSE).
+![Uploading image.png…]()
